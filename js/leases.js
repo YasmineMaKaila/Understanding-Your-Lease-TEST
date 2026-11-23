@@ -1,7 +1,13 @@
 /*  leases.js — the lease registry.
  *
- *  Each entry bundles one lease's content modules with the metadata the picker needs.
+ *  Each entry bundles one lease's content module with the metadata the picker needs.
  *  Adding a third lease means adding a data module and one entry here; app.js does not change.
+ *
+ *  `id` is also the narration namespace. Clip keys are `<id>/<hotspotId>` and clip files live
+ *  in assets/audio/<id>/, because 16 hotspot ids are shared between the Georgia and Texas
+ *  leases — "parties", "rent", "animals" and so on. Without the namespace a Georgia recording
+ *  would play over a Texas term, and the generator's stale-clip sweep would delete the other
+ *  lease's clips on every run.
  */
 
 import * as ga from './lease-data.js';

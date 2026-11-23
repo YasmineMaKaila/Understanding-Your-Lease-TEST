@@ -330,6 +330,20 @@ export const LEASE = [
         "paragraphRef": "Parties (page 1)",
         "title": "Parties and Occupants",
         "meaning": "Everyone who signs this Lease is listed under “Residents.” Anyone who will live in the apartment without signing is listed under “Occupants.” The owner is named on the right.",
+        "facts": [
+          [
+            "Residents",
+            "Riley Morgan and Sam Delgado"
+          ],
+          [
+            "Occupant",
+            "Nico Morgan"
+          ],
+          [
+            "Owner",
+            "Bluebonnet Commons Partners, L.P."
+          ]
+        ],
         "definitionTitle": "Parties",
         "definition": "Names of the residents signing the lease.",
         "definition2Title": "Occupants",
@@ -353,6 +367,20 @@ export const LEASE = [
         "paragraphRef": "Lease Details A (Par. 2)",
         "title": "The Apartment",
         "meaning": "Box A identifies the exact apartment being leased: street address, apartment number, city, state and ZIP.",
+        "facts": [
+          [
+            "Apartment",
+            "318"
+          ],
+          [
+            "Address",
+            "2500 Ridgeline Commons Drive"
+          ],
+          [
+            "City",
+            "Frisco, TX 75034"
+          ]
+        ],
         "definitionTitle": "Property description",
         "definition": "The full address and a clear description of the property being leased.",
         "whyItMatters": "This is the specific home the Lease covers. Every other provision in the document refers back to it.",
@@ -374,6 +402,16 @@ export const LEASE = [
         "paragraphRef": "Lease Details B",
         "title": "Initial Lease Term",
         "meaning": "Box B gives the date the Lease begins and the date it ends. The end date runs to 11:59 p.m. on the day shown.",
+        "facts": [
+          [
+            "Begins",
+            "October 10, 2026"
+          ],
+          [
+            "Ends",
+            "11:59 p.m. on September 30, 2027"
+          ]
+        ],
         "definitionTitle": "Lease term",
         "definition": "The agreed-upon period of time in which the lease is in effect.",
         "whyItMatters": "The term sets how long you are committed and when notice obligations and renewal provisions come into play.",
@@ -395,6 +433,20 @@ export const LEASE = [
         "paragraphRef": "Lease Details C and D (Par. 3)",
         "title": "Monthly Base Rent and Prorated Rent",
         "meaning": "Box C is the monthly base rent. Box D is the prorated amount charged for a partial first month, because the term starts part-way through the month.",
+        "facts": [
+          [
+            "Monthly base rent",
+            "$1,540.00"
+          ],
+          [
+            "First month prorated",
+            "$1,092.96"
+          ],
+          [
+            "Daily rate",
+            "$49.68"
+          ]
+        ],
         "definitionTitle": "Rent",
         "definition": "The rent amount, payment due date, accepted payment methods, and any late fees.",
         "definition2Title": "Prorated",
@@ -418,6 +470,12 @@ export const LEASE = [
         "paragraphRef": "Lease Details E (Par. 5)",
         "title": "Security Deposit",
         "meaning": "Box E is the total security deposit for all residents. The box notes that any animal deposit is handled separately in an Animal Addendum.",
+        "facts": [
+          [
+            "Security deposit",
+            "$400.00"
+          ]
+        ],
         "definitionTitle": "Security deposit",
         "definition": "A deposit held by the landlord for the term of the lease. It can be used by the landlord for any damage to the apartment, or for any unpaid rent or utility bills.",
         "whyItMatters": "The deposit is held for the term of the Lease and may be drawn on for damage or for money owed, in accordance with the Lease and as allowed by law.",
@@ -439,6 +497,12 @@ export const LEASE = [
         "paragraphRef": "Lease Details F (Par. 4)",
         "title": "Notice of Termination or Intent to Move Out",
         "meaning": "Box F sets the minimum written notice you must give to end the Lease at the end of the initial term or during a renewal period. The box also states that if the number of days is left blank, at least 30 days' notice is required.",
+        "facts": [
+          [
+            "Written notice required",
+            "60 days"
+          ]
+        ],
         "definitionTitle": "Notice to vacate",
         "definition": "A formal notice given to the landlord by a resident stating they intend to end occupancy of the premises and not renew the lease.",
         "definition2Title": "Termination",
@@ -462,6 +526,20 @@ export const LEASE = [
         "paragraphRef": "Lease Details G and H (Par. 3.3, 3.4)",
         "title": "Late Fees and Returned Payment Fee",
         "meaning": "Box G sets the late fee and the day of the month after which rent is late. Box H sets the fee for a returned check or a rejected electronic payment.",
+        "facts": [
+          [
+            "Initial late fee",
+            "10% of one month's base rent"
+          ],
+          [
+            "Late after",
+            "11:59 p.m. on the 3rd"
+          ],
+          [
+            "Returned or rejected payment",
+            "$75.00"
+          ]
+        ],
         "definitionTitle": "Rent",
         "definition": "The rent amount, payment due date, accepted payment methods, and any late fees.",
         "whyItMatters": "Both figures are fixed here in the Lease Details and are referred to, rather than repeated, by the paragraphs later in the document.",
@@ -489,6 +567,20 @@ export const LEASE = [
         "paragraphRef": "Lease Details I, J and K (Par. 7.1, 7.2, 12.2)",
         "title": "Reletting Charge, Early Termination Option, and Violation Charges",
         "meaning": "Box I sets the reletting charge, which the box itself caps at 85% of the highest monthly Rent during the Lease term. Box J sets the early termination fee and the notice required to use that option. Box K sets the animal violation charges.",
+        "facts": [
+          [
+            "Reletting charge",
+            "$1,309.00"
+          ],
+          [
+            "Early termination fee",
+            "$3,080.00"
+          ],
+          [
+            "Animal violation",
+            "$100.00, then $10.00 per day per animal"
+          ]
+        ],
         "whyItMatters": "These are the three money figures attached to leaving early or breaking a rule, and each is defined by a paragraph later in the Lease.",
         "example": "Reletting charge $1,309.00; early termination fee $3,080.00 with 60 days' notice; animal violation charges of $100.00 initially and $10.00 per day per animal.",
         "source": "Lease Details I, J & K — Paragraphs 7.1, 7.2 and 12.2",
@@ -521,6 +613,24 @@ export const LEASE = [
         "paragraphRef": "Lease Details L, M and N (Par. 3.5)",
         "title": "Additional Rent, Utilities, and Other Charges",
         "meaning": "Box L lists the monthly recurring fixed charges billed on top of base rent. Box M covers variable utilities and the utility connection or transfer fee. Box N covers access devices and the required insurance liability limit.",
+        "facts": [
+          [
+            "Trash",
+            "$10.00 a month"
+          ],
+          [
+            "Pest control",
+            "$6.00 a month"
+          ],
+          [
+            "Stormwater, rent and ancillary billing fee",
+            "$6.00 a month"
+          ],
+          [
+            "Utility connection or transfer",
+            "$50.00"
+          ]
+        ],
         "definitionTitle": "Utilities and expenses",
         "definition": "Which utilities, services, and other property-related expenses are the responsibility of the landlord or the resident.",
         "whyItMatters": "The Lease defines “Rent” as monthly base rent plus these monthly recurring fixed charges, so box L is part of what is due on the 1st — not a separate bill.",
@@ -650,6 +760,20 @@ export const LEASE = [
         "title": "Late Fees and Returned Payment Fee",
         "leaseLanguage": "Late Fees. If we don’t receive your monthly base rent in full when it’s due, you must pay late fees as outlined in Lease Details.",
         "meaning": "If base rent is not received in full when due, the late fees set out in Lease Details apply. A returned check or rejected electronic payment carries the fee in Lease Details, plus late fees, until payment is received in an acceptable form.",
+        "facts": [
+          [
+            "Initial late fee",
+            "10%"
+          ],
+          [
+            "Rent late after",
+            "the 3rd"
+          ],
+          [
+            "Rejected payment",
+            "$75.00"
+          ]
+        ],
         "definitionTitle": "Rent",
         "definition": "The rent amount, payment due date, accepted payment methods, and any late fees.",
         "whyItMatters": "Both paragraphs point back to the Lease Details boxes on page 1 rather than stating amounts here.",
@@ -736,6 +860,12 @@ export const LEASE = [
         "title": "Security Deposit, Refunds and Deductions",
         "leaseLanguage": "Security Deposit. The total security deposit for all residents is due on or before the date this Lease is signed. Any animal deposit will be designated in an animal addendum. Security deposits may not be applied to Rent without our prior written consent.",
         "meaning": "The total security deposit for all residents is due on or before the day the Lease is signed and may not be applied to Rent without written consent. To receive a written description and itemised list of charges or a refund, you must give advance notice of move-out under Paragraph 25 and a forwarding address in writing.",
+        "facts": [
+          [
+            "Security deposit",
+            "$400.00"
+          ]
+        ],
         "definitionTitle": "Security deposit",
         "definition": "A deposit held by the landlord for the term of the lease. It can be used by the landlord for any damage to the apartment, or for any unpaid rent or utility bills.",
         "definition2Title": "Wear and tear",
@@ -761,6 +891,12 @@ export const LEASE = [
         "title": "Insurance",
         "leaseLanguage": "Insurance. Our insurance doesn’t cover the loss of or damage to your personal property. You will be required to have liability insurance as specified in this Lease unless otherwise prohibited by law. …",
         "meaning": "Paragraph 6 states that the community's insurance does not cover loss of or damage to your personal property, and that you are required to carry liability insurance as specified in the Lease unless the law prohibits it.",
+        "facts": [
+          [
+            "Required liability limit",
+            "$300,000.00 per occurrence"
+          ]
+        ],
         "whyItMatters": "The required liability limit is set in box N on page 1.",
         "example": "The required insurance liability limit is $300,000.00 per occurrence.",
         "source": "Lease Paragraph 6 | Lease Details N",
@@ -782,6 +918,20 @@ export const LEASE = [
         "title": "Reletting, Early Lease Termination, and Delay of Occupancy",
         "leaseLanguage": "Reletting and Early Lease Termination. This Lease may not be terminated early except as provided in this Lease.",
         "meaning": "Paragraph 7 states the Lease may not be terminated early except as the Lease provides. Paragraph 7.1 sets the reletting charge and when it applies. Paragraph 7.2 is the early termination option procedure. Paragraph 7.3 notes rights that may exist under Texas law in certain situations. Paragraph 8 covers delay of occupancy and the right to terminate in writing if the community gives notice of a delay.",
+        "facts": [
+          [
+            "Reletting charge",
+            "$1,309.00"
+          ],
+          [
+            "Capped at",
+            "85% of the highest monthly Rent"
+          ],
+          [
+            "Early termination fee",
+            "$3,080.00 with 60 days' notice"
+          ]
+        ],
         "whyItMatters": "Paragraph 7.1 says the reletting charge is not a cancellation fee and does not release you from the Lease.",
         "example": "The reletting charge is $1,309.00 — the Lease Details box caps it at 85% of the highest monthly Rent during the term. The early termination fee is $3,080.00 with 60 days' notice.",
         "source": "Lease Paragraphs 7 through 8.1",
@@ -920,6 +1070,12 @@ export const LEASE = [
         "title": "Notice of Convictions, Registration, Odors and Noise",
         "leaseLanguage": "Notice of Convictions and Registration. You must notify us within 15 days if you or any of your occupants: (A) are convicted of any felony, (B) are convicted of any misdemeanor involving a controlled substance, violence to another person, or destruction of property, or (C) register …",
         "meaning": "Paragraph 10.4 requires you to tell the community within 15 days if you or an occupant is convicted of a felony, is convicted of a misdemeanour involving a controlled substance, violence to another person or destruction of property, or registers as a sex offender. Paragraph 10.5 states that cooking odours, everyday noise and sounds of repair, renovation or construction are a normal part of multifamily living.",
+        "facts": [
+          [
+            "Notice required within",
+            "15 days"
+          ]
+        ],
         "source": "Lease Paragraphs 10.4 and 10.5",
         "needsContent": true,
         "flagNote": "No WIL entries. Restatement only. 10.4 carries a deadline — confirm the framing before publication.",
@@ -966,6 +1122,16 @@ export const LEASE = [
         "title": "Animals, Removal, and Violation Charges",
         "leaseLanguage": "Animals. No living creatures of any kind are allowed, even temporarily, anywhere in the apartment or apartment community unless we’ve given written permission. …",
         "meaning": "No animal of any kind is allowed anywhere in the apartment or the community, even temporarily, without written permission. If an animal is allowed you sign an Animal Addendum and pay the deposit, fees and additional monthly rent it sets out. Paragraph 12.1 covers removal of an unauthorised animal; Paragraph 12.2 covers the charges that apply if the animal rules are broken.",
+        "facts": [
+          [
+            "Initial violation charge",
+            "$100.00"
+          ],
+          [
+            "Daily charge",
+            "$10.00 per day per animal"
+          ]
+        ],
         "definitionTitle": "Animal restrictions",
         "definition": "The restrictions on animals on the property. For pets there may be an additional Pet Addendum to reference.",
         "whyItMatters": "Violation charges run from the date the animal was brought into the apartment until it is removed — not from the date it is discovered.",
@@ -1124,6 +1290,16 @@ export const LEASE = [
         "title": "Our Right to Terminate, and Property Closure",
         "leaseLanguage": "Our Right to Terminate for Apartment Community Damage or Closure. If, in our sole judgment, damages to the unit or building are significant or performance of needed repairs poses a danger to you, we may terminate this Lease and your right to possession by giving you …",
         "meaning": "Paragraph 16 allows the community to end the Lease and your right to possession on at least 7 days' written notice if, in its sole judgment, damage to the unit or building is significant or carrying out repairs would put you in danger; it states that prorated rent and all deposits, less lawful deductions, would be refunded. Paragraph 16.1 allows termination on at least 30 days' written notice for demolition, closure for at least 6 months, or eminent domain.",
+        "facts": [
+          [
+            "Damage or unsafe repairs",
+            "at least 7 days' written notice"
+          ],
+          [
+            "Demolition or closure",
+            "at least 30 days' written notice"
+          ]
+        ],
         "source": "Lease Paragraphs 16 and 16.1",
         "needsContent": true,
         "flagNote": "No WIL entry. Two different notice periods — 7 days and 30 days — confirm the framing before publication.",
@@ -1348,6 +1524,12 @@ export const LEASE = [
         "title": "Eviction",
         "leaseLanguage": "Eviction. If you default, including holding over, we may end your rights of occupancy and possession by giving you at least a 24-hour written Notice to Vacate or written Notice to Pay Rent or Vacate, either of which may be given by any method allowed under …",
         "meaning": "Paragraph 23.2 states that if you default, including holding over, the community may end your rights of occupancy and possession by giving at least a 24-hour written Notice to Vacate or Notice to Pay Rent or Vacate, by any method the law allows, including email and other electronic means.",
+        "facts": [
+          [
+            "Notice to Vacate",
+            "at least 24 hours, in writing"
+          ]
+        ],
         "definitionTitle": "Eviction",
         "definition": "The formal process that terminates the lease early. Eviction takes place as a result of certain conditions, which the lease outlines.",
         "source": "WIL: Eviction | Lease Paragraph 23.2",
@@ -1411,6 +1593,12 @@ export const LEASE = [
         "title": "Representatives' Authority and Move-Out Notice",
         "leaseLanguage": "Representatives’ Authority and Waivers. Our representatives (including management personnel, employees, and agents) have no authority to waive, amend, or terminate this Lease or any part of it unless in writing and signed, and no authority to make promises, representations, or agreements that impose security duties or …",
         "meaning": "Paragraph 24 states that representatives have no authority to waive, amend or terminate the Lease, or to make promises that impose obligations on the owner, unless it is in writing and signed. Paragraph 25 requires advance written move-out notice as stated in Paragraph 4, even if the Lease has become month-to-month, and states the move-out date cannot be changed unless both sides agree in writing.",
+        "facts": [
+          [
+            "Written move-out notice",
+            "60 days"
+          ]
+        ],
         "definitionTitle": "Notice to vacate",
         "definition": "A formal notice given to the landlord by a resident stating they intend to end occupancy of the premises and not renew the lease.",
         "whyItMatters": "A verbal assurance from a staff member does not change the Lease, and a verbal move-out date does not count.",
