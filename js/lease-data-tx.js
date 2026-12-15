@@ -1391,6 +1391,14 @@ export const LEASE = [
         "definition2": "A form provided at move-in on which the resident notes all defects or damage before returning it to the owner's representative.",
         "whyItMatters": "The Inventory and Condition Form is how existing damage is recorded before it can be attributed to you at move-out.",
         "source": "WIL: Home Alterations | Lease Paragraphs 20, 20.1 and 20.2",
+        "soe": [
+          {
+            "number": 284,
+            "title": "Security Deposit Refunds",
+            "section": "Resident",
+            "url": "https://cortlandpartners.sharepoint.com/sites/SOES/SitePages/soes_resident.aspx"
+          }
+        ],
         "needsContent": false,
         "rects": [
           {

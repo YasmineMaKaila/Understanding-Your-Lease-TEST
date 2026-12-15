@@ -127,21 +127,27 @@ the data so the two don't drift.
 
 ## Listen narration (ElevenLabs, voice: Jessica)
 
-Each term's **Listen** button plays a recording of the right-hand panel in this order, skipping any
-section the term does not have: **Lease Language → What This Means → Why It Matters → Important to
-Know**. Key Term, Example, SOE links and review flags are not read.
+Each term's **Listen** button plays a recording of **What This Means**, then **Example** where the
+term has one. The lease excerpt, Key Term, Why It Matters, Important to Know, the facts table, SOE
+links and review flags are not read — they are on the page to read.
 
 Recordings are made ahead of time, so no ElevenLabs key is ever in the browser:
 
 ```bash
-node tools/generate-narration.mjs --dry-run                     # what would be recorded, and how many characters
-ELEVENLABS_API_KEY=sk_... node tools/generate-narration.mjs     # record into assets/audio/
+node tools/generate-narration.mjs --dry-run --lease=tx                     # what would be recorded, and how many characters
+ELEVENLABS_API_KEY=sk_... node tools/generate-narration.mjs --lease=tx     # record into assets/audio/tx/
 ```
 
-To record from GitHub instead of your own computer, copy `tools/record-narration.yml` to
-`.github/workflows/record-narration.yml` at the top of the repository, add the key as the
-repository secret `ELEVENLABS_API_KEY`, and run **Record Jessica narration** from the Actions tab.
-Use `--only=<term-id>` (or the workflow's "Test one term" box) to record a single test clip.
+Leave `--lease` off to do both. Current totals: Texas 56 clips / 18,821 characters, Georgia 50 /
+8,623, both 106 / 27,444.
+
+**To record from GitHub instead of your own computer**, add the key as the repository secret
+`ELEVENLABS_API_KEY` (Settings → Secrets and variables → Actions), then run **Record Jessica
+narration** from the Actions tab. The workflow is already installed at
+`.github/workflows/record-narration.yml`. It takes the folder holding `index.html` (`.` if the
+guide is at the repository root), which lease, an optional single term for a test clip, and a
+**dry run** checkbox that lists what would be recorded without calling the API or spending
+anything. It commits the clips and the manifest back to the repository itself.
 
 Every clip is fingerprinted from its exact script, so **after any copy change, run the script again**:
 it re-records only the terms whose wording changed and deletes clips for terms that no longer

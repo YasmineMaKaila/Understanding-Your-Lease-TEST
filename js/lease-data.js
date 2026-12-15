@@ -1133,6 +1133,7 @@ export const LEASE = [
             "label": "Security Deposit Deductions (Paragraph 50), page 8"
           }
         ],
+        "source": "WIL: Home Alterations | Lease 26",
         "soe": [
           {
             "number": 180,
@@ -1145,9 +1146,14 @@ export const LEASE = [
             "title": "Alarm Systems",
             "section": "Service",
             "url": "https://cortlandpartners.sharepoint.com/sites/SOES/SitePages/soes_services.aspx"
+          },
+          {
+            "number": 284,
+            "title": "Security Deposit Refunds",
+            "section": "Resident",
+            "url": "https://cortlandpartners.sharepoint.com/sites/SOES/SitePages/soes_resident.aspx"
           }
         ],
-        "source": "WIL: Home Alterations | Lease 26",
         "needsContent": false,
         "rects": [
           {

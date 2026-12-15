@@ -6,9 +6,11 @@
 
    The Listen button reads ONLY these right-panel sections, in this order,
    skipping any a term does not have:
-       Lease Language → What This Means → Why It Matters → Important to Know
-   Key Term, Example, SOE links, review flags and provenance are never read.
-   Every term with any of those sections gets a Listen button.
+       What This Means → Example
+   The lease excerpt, Key Term, Why It Matters, Important to Know, the facts table,
+   SOE links, review flags and provenance are never read: a listener gets the plain-
+   language takeaway and, where there is one, the worked example. Everything else is
+   on the page to read. Every term with either section gets a Listen button.
    =========================================================================== */
 
 export const VOICE = {
@@ -20,16 +22,12 @@ export const VOICE = {
 export const AUDIO_DIR = 'assets/audio/';
 export const MANIFEST_URL = AUDIO_DIR + 'manifest.json';
 
-const asText = (v) => (Array.isArray(v) ? v.join(' ') : v || '');
-
 /** the panel sections that are narrated, as [{ label, text }] */
 export function narrationSections(h) {
   if (!h) return [];
   return [
-    ['Lease language', h.leaseLanguage],
     ['What this means', h.meaning],
-    ['Why it matters', h.whyItMatters],
-    ['Important to know', asText(h.importantToKnow)],
+    ['Example', h.example],
   ]
     .filter(([, t]) => t && t.trim())
     .map(([label, text]) => ({ label, text: speakable(text) }));

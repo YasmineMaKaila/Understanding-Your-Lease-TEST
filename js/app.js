@@ -491,7 +491,7 @@ function renderPanel() {
   head.id = 'term-title-' + h.id;
   headText.appendChild(head);
   headRow.appendChild(headText);
-  attachListen(headRow, h);              // reads the same sections as before
+  attachListen(headRow, h);              // reads the takeaway and the example (js/narration.js)
   term.appendChild(headRow);
   els.panelBody.setAttribute('aria-labelledby', head.id);
   els.panelTitle.textContent = h.title;
@@ -506,8 +506,9 @@ function renderPanel() {
   }
 
   /* ---- 2. NOTICE ------------------------------------------------------- */
-  /* The few concrete facts this provision turns on. `Important to Know` used to sit
-     here, in the mock's caption position; it now follows the disclosures instead. */
+  /* The few concrete facts this provision turns on, then anything the lease
+     makes a point of. `importantToKnow` keeps its label rather than becoming a
+     caption: it is the brief's callout for something particularly important. */
   if (h.facts && h.facts.length) {
     const f = el('section', 'facts');
     f.appendChild(el('h4', 'facts__h', 'In this example lease'));
@@ -520,6 +521,19 @@ function renderPanel() {
     });
     f.appendChild(dl);
     term.appendChild(f);
+  }
+
+  if (h.importantToKnow) {
+    const c = el('div', 'callout');
+    const lab = el('div', 'callout__label');
+    lab.appendChild(el('span', null, 'Important to Know'));
+    c.appendChild(lab);
+    [].concat(h.importantToKnow).forEach((t) => {
+      const q = el('p');
+      richText(q, t);
+      c.appendChild(q);
+    });
+    term.appendChild(c);
   }
 
   /* ---- 3. APPLY and 4. EXPLORE ----------------------------------------- */
@@ -619,21 +633,7 @@ function renderPanel() {
 
   if (discl.children.length) term.appendChild(discl);
 
-  if (h.importantToKnow) {
-    const c = el('div', 'callout');
-    const lab = el('div', 'callout__label');
-    lab.appendChild(el('span', null, 'Important to Know'));
-    c.appendChild(lab);
-    [].concat(h.importantToKnow).forEach((t) => {
-      const q = el('p');
-      richText(q, t);
-      c.appendChild(q);
-    });
-    term.appendChild(c);
-  }
-
-  /* `Important to Know` keeps its label and its callout rather than becoming a grey
-     caption: it is the brief's callout for something particularly important. */
+  /* ---- surfaced, never silently reconciled ----------------------------- */
   if (h.contentFlag && h.flagNote) {
     const c = el('div', 'callout callout--flag');
     const lab = el('div', 'callout__label');
@@ -825,7 +825,8 @@ function activateLease(id, { announceIt = false } = {}) {
   fitDoc();
 
   if (announceIt) {
-    announce(`${L.label} lease selected. ${L.form}. ${L.pageCount} pages, ${L.termCount} explained terms.`);
+    // kept in step with the card: a screen reader hears what the card now shows
+    announce(`${L.label} lease selected. ${L.form}.`);
   }
 }
 
@@ -841,6 +842,23 @@ function preloadFirstPage(L) {
   link.href = L.pages[0].image;
 }
 
+/** The state's outline, drawn from js/leases.js. Decorative: the card's text names
+ *  the lease, so the icon is hidden from assistive technology. */
+function stateIcon(L) {
+  const NS = 'http://www.w3.org/2000/svg';
+  const wrap = el('span', 'pick__shape');
+  if (!L.shape) { wrap.textContent = L.state; return wrap; }
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', '0 0 100 100');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('focusable', 'false');
+  const path = document.createElementNS(NS, 'path');
+  path.setAttribute('d', L.shape);
+  svg.appendChild(path);
+  wrap.appendChild(svg);
+  return wrap;
+}
+
 /** Build the intro picker and the masthead switcher from LEASES. */
 function renderLeaseControls() {
   const grid = els.pickerGrid;
@@ -851,12 +869,10 @@ function renderLeaseControls() {
       b.type = 'button';
       b.setAttribute('role', 'radio');
       b.dataset.lease = id;
-      b.appendChild(el('span', 'pick__state', L.state));
+      b.appendChild(stateIcon(L));
       const body = el('span', 'pick__body');
       body.appendChild(el('span', 'pick__label', `${L.label} lease`));
       body.appendChild(el('span', 'pick__form', L.formShort));
-      body.appendChild(el('span', 'pick__blurb', L.blurb));
-      body.appendChild(el('span', 'pick__meta', `${L.pageCount} pages · ${L.termCount} explained terms`));
       b.appendChild(body);
       b.addEventListener('click', () => activateLease(id, { announceIt: true }));
       grid.appendChild(b);

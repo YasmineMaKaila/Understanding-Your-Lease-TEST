@@ -852,14 +852,14 @@ button { font: inherit; color: inherit; }
 .picker__note { margin-top: 5.4px; font-size: 12.6px; color: var(--ink-3); line-height: 1.5; }
 
 .picker__grid {
-  margin-top: 14.4px;
-  display: grid; gap: 10.8px;
-  grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+  margin-top: 16.2px;
+  display: grid; gap: 14.4px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
 }
 
 .pick {
-  display: flex; gap: 12.6px; align-items: flex-start; text-align: left;
-  padding: 14.4px 14.4px 13.5px;
+  display: flex; gap: 18px; align-items: center; text-align: left;
+  padding: 16.2px 19.8px;
   background: var(--paper);
   border: 1px solid var(--line); border-radius: var(--radius);
   cursor: pointer; font: inherit; color: inherit;
@@ -872,20 +872,25 @@ button { font: inherit; color: inherit; }
   box-shadow: inset 0 0 0 1px var(--accent);
 }
 
-.pick__state {
+/* the state's outline, from js/leases.js — real Census boundaries, not an approximation */
+.pick__shape {
   flex: 0 0 auto;
   display: grid; place-items: center;
-  width: 38px; height: 38px; border-radius: var(--radius-sm);
-  background: #eceef1; color: var(--ink-2);
-  font-size: 13.5px; font-weight: 500; letter-spacing: .04em;
+  width: 76px; height: 76px;
+  color: var(--ink-3);
+  font-size: 13.5px; font-weight: 500; letter-spacing: .04em;   /* fallback if no shape */
 }
-.pick.is-on .pick__state { background: var(--accent); color: #fff; }
+.pick__shape svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.pick__shape path {
+  fill: #002D72; opacity: .34;
+  transition: opacity var(--dur) var(--ease), fill var(--dur) var(--ease);
+}
+.pick:hover .pick__shape path { opacity: .5; }
+.pick.is-on .pick__shape path { opacity: 1; }   /* same Cortland navy, full strength */
 
-.pick__body { display: flex; flex-direction: column; gap: 3.6px; min-width: 0; }
-.pick__label { font-size: 13.5px; font-weight: 500; color: var(--ink); }
+.pick__body { display: flex; flex-direction: column; gap: 2.7px; min-width: 0; }
+.pick__label { font-size: 14.85px; font-weight: 500; color: var(--ink); }
 .pick__form  { font-size: 11.7px; color: var(--ink-3); }
-.pick__blurb { font-size: 12.6px; color: var(--ink-2); line-height: 1.5; margin-top: 2.7px; }
-.pick__meta  { font-size: 11.25px; color: var(--ink-3); margin-top: 3.6px; }
 
 /* the selected card is not signalled by colour alone */
 .pick__label::after { content: ""; }
@@ -916,6 +921,12 @@ button { font: inherit; color: inherit; }
 @media (max-width: 719px) {
   .leaseswitch__label { display: none; }
   .leaseswitch { margin-left: 7.2px; }
+}
+
+@media (max-width: 460px) {
+  .pick { gap: 13.5px; padding: 16.2px; }
+  .pick__shape { width: 58px; height: 58px; }
+  .pick__label { font-size: 14.4px; }
 }
 
 /* =========================================================================

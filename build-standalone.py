@@ -71,7 +71,6 @@ binding = ('const ga = { FICTION: GA_FICTION, KEY_TERMS: GA_KEY_TERMS, '
            'SUMMARY: TX_SUMMARY, LEASE: TX_LEASE };\n')
 
 app_js = re.sub(r"^import \{[^}]*\} from '\./leases\.js';\s*$", '', app_js, flags=re.M)
-app_js = re.sub(r"^import \{[^}]*\} from '\./narration\.js';\s*$", '', app_js, flags=re.M | re.S)
 app_js = re.sub(r"^import \{[\s\S]*?\} from '\./narration\.js';\s*$", '', app_js, flags=re.M)
 
 # the manifest is fetched at runtime; on file:// that fetch fails, so inline it
