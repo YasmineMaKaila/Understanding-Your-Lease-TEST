@@ -4,5 +4,11 @@
     "id": "cgSgspJ2msm6clMCkdW9",
     "model": "eleven_multilingual_v2"
   },
-  "clips": {}
+  "clips": {
+    "tx/rent-prorated": {
+      "file": "tx/rent-prorated.mp3",
+      "hash": "bc67dd3a",
+      "chars": 354
+    }
+  }
 }
