@@ -488,7 +488,7 @@ export const LEASE = [
         "definitionTitle": "Prorated",
         "definition": "The amount of rent charged when the first or last month of a lease is less than a full month.",
         "whyItMatters": "Paragraph 6 sets the due date as the 1st of each month with no grace period, and states that all payment obligations under the lease constitute rent.",
-        "example": "Rent is $1,675.00. Because the term begins September 10, the first month is prorated to $1,172.50 — 21 days at $55.83 a day. Rent unpaid after the 3rd draws a late charge of 10% of monthly rent, which 6 caps at ten percent; a returned payment adds $50.00 plus a late charge.",
+        "example": "Rent is $1,675.00. Because the term begins September 10, the first month is prorated to $1,172.50 — 21 days at $55.83 a day. Rent unpaid after the 3rd draws a late charge of 10% of monthly rent, which Paragraph 6 caps at ten percent; a returned payment adds $50.00 plus a late charge.",
         "importantToKnow": "The typed Special Provision on page Paragraph 2 states that the landlord reserves the right to reject any partial rent payment.",
         "crossRef": [
           {
@@ -690,7 +690,7 @@ export const LEASE = [
           ]
         ],
         "whyItMatters": "Paragraph 11 states the reletting charge is not a cancellation or buyout fee and does not release the resident from the lease.",
-        "example": "The reletting charge is $1,675.00, which 11 caps at 100% of the highest monthly rent during the term.",
+        "example": "The reletting charge is $1,675.00, which Paragraph 11 caps at 100% of the highest monthly rent during the term.",
         "importantToKnow": "Paragraph 11 states that if no amount is stipulated, the resident must pay the actual reletting costs so far as they can be determined.",
         "source": "Lease 11, adjacent to WIL: Release of Resident",
         "needsContent": false,

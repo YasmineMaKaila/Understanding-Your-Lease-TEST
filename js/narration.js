@@ -7,6 +7,12 @@
    The Listen button reads ONLY these right-panel sections, in this order,
    skipping any a term does not have:
        What This Means → Example
+
+   Each is introduced by a spoken lead-in — "So what does this mean?" and
+   "In this example:" — which is why the leads carry their own punctuation and
+   narrationScript() does not add a full stop after them. The question mark is
+   deliberate: it gives the voice a rising intonation and keeps it conversational.
+   These leads are spoken only; the headings on the page are set in js/app.js.
    The lease excerpt, Key Term, Why It Matters, Important to Know, the facts table,
    SOE links, review flags and provenance are never read: a listener gets the plain-
    language takeaway and, where there is one, the worked example. Everything else is
@@ -60,6 +66,7 @@ function speakable(str) {
     .replace(/\*\*([^*]+)\*\*/g, '$1')                 // **bold** markers
     .replace(/\s*…\s*/g, '. ')                          // omitted text → a pause
     .replace(/§\s*/g, 'Section ')
+    .replace(/\s&\s/g, ' and ')                        // "Bank & Trust" reads as "and"
     .replace(/\s+/g, ' ')
     .trim();
   // runs of 4+ ALL-CAPS words (the lease's shouted notices) read better in
