@@ -4,5 +4,536 @@
     "id": "cgSgspJ2msm6clMCkdW9",
     "model": "eleven_multilingual_v2"
   },
-  "clips": {}
+  "clips": {
+    "ga/parties": {
+      "file": "ga/parties.mp3",
+      "hash": "acf9ccd1",
+      "chars": 258
+    },
+    "ga/occupants": {
+      "file": "ga/occupants.mp3",
+      "hash": "71f12e9f",
+      "chars": 372
+    },
+    "ga/lease-term": {
+      "file": "ga/lease-term.mp3",
+      "hash": "c6cf1962",
+      "chars": 217
+    },
+    "ga/security-deposit": {
+      "file": "ga/security-deposit.mp3",
+      "hash": "7ec8eff9",
+      "chars": 145
+    },
+    "ga/keys": {
+      "file": "ga/keys.mp3",
+      "hash": "2ed6bbc7",
+      "chars": 241
+    },
+    "ga/rent": {
+      "file": "ga/rent.mp3",
+      "hash": "4a409c64",
+      "chars": 412
+    },
+    "ga/utilities": {
+      "file": "ga/utilities.mp3",
+      "hash": "002978fe",
+      "chars": 265
+    },
+    "ga/utility-restrictions": {
+      "file": "ga/utility-restrictions.mp3",
+      "hash": "71a266af",
+      "chars": 194
+    },
+    "ga/insurance": {
+      "file": "ga/insurance.mp3",
+      "hash": "986fdfd5",
+      "chars": 294
+    },
+    "ga/locks": {
+      "file": "ga/locks.mp3",
+      "hash": "64925feb",
+      "chars": 214
+    },
+    "ga/special-provisions": {
+      "file": "ga/special-provisions.mp3",
+      "hash": "e322b5d6",
+      "chars": 234
+    },
+    "ga/early-moveout": {
+      "file": "ga/early-moveout.mp3",
+      "hash": "c8c2fc51",
+      "chars": 307
+    },
+    "ga/contractual-lien": {
+      "file": "ga/contractual-lien.mp3",
+      "hash": "1d66b960",
+      "chars": 107
+    },
+    "ga/property-left-behind": {
+      "file": "ga/property-left-behind.mp3",
+      "hash": "be2e60fa",
+      "chars": 197
+    },
+    "ga/first-month-rent": {
+      "file": "ga/first-month-rent.mp3",
+      "hash": "12e5867f",
+      "chars": 133
+    },
+    "ga/rent-increases": {
+      "file": "ga/rent-increases.mp3",
+      "hash": "58b6d233",
+      "chars": 138
+    },
+    "ga/delay-occupancy": {
+      "file": "ga/delay-occupancy.mp3",
+      "hash": "f1a4ef95",
+      "chars": 213
+    },
+    "ga/additional-rent": {
+      "file": "ga/additional-rent.mp3",
+      "hash": "d0003649",
+      "chars": 180
+    },
+    "ga/disclosure-rights": {
+      "file": "ga/disclosure-rights.mp3",
+      "hash": "21c35fda",
+      "chars": 201
+    },
+    "ga/community-policies": {
+      "file": "ga/community-policies.mp3",
+      "hash": "9a8f0f03",
+      "chars": 171
+    },
+    "ga/prohibited-conduct": {
+      "file": "ga/prohibited-conduct.mp3",
+      "hash": "7dc76357",
+      "chars": 109
+    },
+    "ga/parking": {
+      "file": "ga/parking.mp3",
+      "hash": "955c71b0",
+      "chars": 163
+    },
+    "ga/release-of-resident": {
+      "file": "ga/release-of-resident.mp3",
+      "hash": "3e782904",
+      "chars": 91
+    },
+    "ga/military-transfer": {
+      "file": "ga/military-transfer.mp3",
+      "hash": "9da8d72b",
+      "chars": 175
+    },
+    "ga/resident-safety": {
+      "file": "ga/resident-safety.mp3",
+      "hash": "2028eb01",
+      "chars": 199
+    },
+    "ga/crime-emergency": {
+      "file": "ga/crime-emergency.mp3",
+      "hash": "fc36ce6e",
+      "chars": 237
+    },
+    "ga/condition-alterations": {
+      "file": "ga/condition-alterations.mp3",
+      "hash": "7eafb0d9",
+      "chars": 129
+    },
+    "ga/requests-repairs": {
+      "file": "ga/requests-repairs.mp3",
+      "hash": "54071498",
+      "chars": 71
+    },
+    "ga/animals": {
+      "file": "ga/animals.mp3",
+      "hash": "3f96cdae",
+      "chars": 141
+    },
+    "ga/when-we-may-enter": {
+      "file": "ga/when-we-may-enter.mp3",
+      "hash": "c7064830",
+      "chars": 114
+    },
+    "ga/joint-several": {
+      "file": "ga/joint-several.mp3",
+      "hash": "aa7a3ced",
+      "chars": 110
+    },
+    "ga/replacements-subletting": {
+      "file": "ga/replacements-subletting.mp3",
+      "hash": "0354a436",
+      "chars": 127
+    },
+    "ga/responsibilities-owner": {
+      "file": "ga/responsibilities-owner.mp3",
+      "hash": "2d4fc56e",
+      "chars": 154
+    },
+    "ga/default-eviction": {
+      "file": "ga/default-eviction.mp3",
+      "hash": "081b5714",
+      "chars": 140
+    },
+    "ga/holdover-mitigation": {
+      "file": "ga/holdover-mitigation.mp3",
+      "hash": "885c65bb",
+      "chars": 234
+    },
+    "ga/general-clauses": {
+      "file": "ga/general-clauses.mp3",
+      "hash": "24ce25d2",
+      "chars": 139
+    },
+    "ga/notice": {
+      "file": "ga/notice.mp3",
+      "hash": "4947fa20",
+      "chars": 70
+    },
+    "ga/obligation-to-vacate": {
+      "file": "ga/obligation-to-vacate.mp3",
+      "hash": "5c7e60c2",
+      "chars": 203
+    },
+    "ga/payments": {
+      "file": "ga/payments.mp3",
+      "hash": "75958b73",
+      "chars": 227
+    },
+    "ga/moveout-notice": {
+      "file": "ga/moveout-notice.mp3",
+      "hash": "d0660522",
+      "chars": 164
+    },
+    "ga/moveout-procedures": {
+      "file": "ga/moveout-procedures.mp3",
+      "hash": "aa807a51",
+      "chars": 109
+    },
+    "ga/cleaning": {
+      "file": "ga/cleaning.mp3",
+      "hash": "64ccb104",
+      "chars": 97
+    },
+    "ga/moveout-inspection": {
+      "file": "ga/moveout-inspection.mp3",
+      "hash": "68cc1558",
+      "chars": 154
+    },
+    "ga/deposit-deductions": {
+      "file": "ga/deposit-deductions.mp3",
+      "hash": "2b823796",
+      "chars": 79
+    },
+    "ga/deposit-return": {
+      "file": "ga/deposit-return.mp3",
+      "hash": "7c4e689c",
+      "chars": 212
+    },
+    "ga/surrender-abandonment": {
+      "file": "ga/surrender-abandonment.mp3",
+      "hash": "8950d1cf",
+      "chars": 164
+    },
+    "ga/disclosure-notice": {
+      "file": "ga/disclosure-notice.mp3",
+      "hash": "972a81db",
+      "chars": 376
+    },
+    "ga/managing-agent-license": {
+      "file": "ga/managing-agent-license.mp3",
+      "hash": "d42381f4",
+      "chars": 167
+    },
+    "ga/signatures": {
+      "file": "ga/signatures.mp3",
+      "hash": "d47e5c7e",
+      "chars": 149
+    },
+    "ga/special-provisions-continued": {
+      "file": "ga/special-provisions-continued.mp3",
+      "hash": "925957d9",
+      "chars": 86
+    },
+    "tx/parties": {
+      "file": "tx/parties.mp3",
+      "hash": "eff13633",
+      "chars": 349
+    },
+    "tx/apartment": {
+      "file": "tx/apartment.mp3",
+      "hash": "672b2530",
+      "chars": 212
+    },
+    "tx/lease-term": {
+      "file": "tx/lease-term.mp3",
+      "hash": "9650f3de",
+      "chars": 218
+    },
+    "tx/rent-prorated": {
+      "file": "tx/rent-prorated.mp3",
+      "hash": "15101478",
+      "chars": 369
+    },
+    "tx/security-deposit": {
+      "file": "tx/security-deposit.mp3",
+      "hash": "7d19fb86",
+      "chars": 212
+    },
+    "tx/move-out-notice-box": {
+      "file": "tx/move-out-notice-box.mp3",
+      "hash": "c2c90e9b",
+      "chars": 327
+    },
+    "tx/late-fees": {
+      "file": "tx/late-fees.mp3",
+      "hash": "83df5779",
+      "chars": 356
+    },
+    "tx/charges": {
+      "file": "tx/charges.mp3",
+      "hash": "93fd7652",
+      "chars": 439
+    },
+    "tx/additional-rent": {
+      "file": "tx/additional-rent.mp3",
+      "hash": "15fafef2",
+      "chars": 497
+    },
+    "tx/definitions": {
+      "file": "tx/definitions.mp3",
+      "hash": "f72f0efb",
+      "chars": 159
+    },
+    "tx/the-apartment": {
+      "file": "tx/the-apartment.mp3",
+      "hash": "f534fc6f",
+      "chars": 252
+    },
+    "tx/rent": {
+      "file": "tx/rent.mp3",
+      "hash": "7e27de0b",
+      "chars": 265
+    },
+    "tx/application-of-payments": {
+      "file": "tx/application-of-payments.mp3",
+      "hash": "a3996843",
+      "chars": 284
+    },
+    "tx/late-returned": {
+      "file": "tx/late-returned.mp3",
+      "hash": "7decdba7",
+      "chars": 382
+    },
+    "tx/utilities-services": {
+      "file": "tx/utilities-services.mp3",
+      "hash": "5ad7ab94",
+      "chars": 112
+    },
+    "tx/lease-changes": {
+      "file": "tx/lease-changes.mp3",
+      "hash": "c22f9ce8",
+      "chars": 104
+    },
+    "tx/automatic-renewal": {
+      "file": "tx/automatic-renewal.mp3",
+      "hash": "8bac6777",
+      "chars": 235
+    },
+    "tx/security-deposit-refunds": {
+      "file": "tx/security-deposit-refunds.mp3",
+      "hash": "db1ac87f",
+      "chars": 456
+    },
+    "tx/insurance": {
+      "file": "tx/insurance.mp3",
+      "hash": "38e0b0d6",
+      "chars": 331
+    },
+    "tx/reletting-termination-delay": {
+      "file": "tx/reletting-termination-delay.mp3",
+      "hash": "a73338c1",
+      "chars": 624
+    },
+    "tx/care-of-unit": {
+      "file": "tx/care-of-unit.mp3",
+      "hash": "8934e14d",
+      "chars": 276
+    },
+    "tx/community-policies": {
+      "file": "tx/community-policies.mp3",
+      "hash": "4785d5d2",
+      "chars": 277
+    },
+    "tx/photo-video": {
+      "file": "tx/photo-video.mp3",
+      "hash": "eb744210",
+      "chars": 203
+    },
+    "tx/disclosure-information": {
+      "file": "tx/disclosure-information.mp3",
+      "hash": "ce36992c",
+      "chars": 329
+    },
+    "tx/guests": {
+      "file": "tx/guests.mp3",
+      "hash": "2f2cd37e",
+      "chars": 427
+    },
+    "tx/convictions-odors": {
+      "file": "tx/convictions-odors.mp3",
+      "hash": "3f9c16b8",
+      "chars": 436
+    },
+    "tx/conduct": {
+      "file": "tx/conduct.mp3",
+      "hash": "245384ad",
+      "chars": 250
+    },
+    "tx/animals": {
+      "file": "tx/animals.mp3",
+      "hash": "54d94149",
+      "chars": 495
+    },
+    "tx/parking": {
+      "file": "tx/parking.mp3",
+      "hash": "238f18ea",
+      "chars": 242
+    },
+    "tx/when-we-may-enter": {
+      "file": "tx/when-we-may-enter.mp3",
+      "hash": "673fe9f7",
+      "chars": 342
+    },
+    "tx/requests-repairs": {
+      "file": "tx/requests-repairs.mp3",
+      "hash": "fd8e8aaa",
+      "chars": 386
+    },
+    "tx/requirement-to-notify": {
+      "file": "tx/requirement-to-notify.mp3",
+      "hash": "778df439",
+      "chars": 400
+    },
+    "tx/utilities-work": {
+      "file": "tx/utilities-work.mp3",
+      "hash": "b12c4384",
+      "chars": 402
+    },
+    "tx/your-remedies": {
+      "file": "tx/your-remedies.mp3",
+      "hash": "c5ccdf42",
+      "chars": 202
+    },
+    "tx/right-to-terminate": {
+      "file": "tx/right-to-terminate.mp3",
+      "hash": "6943eafc",
+      "chars": 485
+    },
+    "tx/assignments-subletting": {
+      "file": "tx/assignments-subletting.mp3",
+      "hash": "a3d3e53b",
+      "chars": 341
+    },
+    "tx/security-safety-devices": {
+      "file": "tx/security-safety-devices.mp3",
+      "hash": "fd12babd",
+      "chars": 490
+    },
+    "tx/resident-safety-loss": {
+      "file": "tx/resident-safety-loss.mp3",
+      "hash": "6c9d3e88",
+      "chars": 316
+    },
+    "tx/condition-alterations": {
+      "file": "tx/condition-alterations.mp3",
+      "hash": "641a30df",
+      "chars": 462
+    },
+    "tx/notices": {
+      "file": "tx/notices.mp3",
+      "hash": "0a74e20f",
+      "chars": 291
+    },
+    "tx/electronic-notice": {
+      "file": "tx/electronic-notice.mp3",
+      "hash": "d46b8cc6",
+      "chars": 438
+    },
+    "tx/liability": {
+      "file": "tx/liability.mp3",
+      "hash": "82e53cc9",
+      "chars": 366
+    },
+    "tx/indemnification": {
+      "file": "tx/indemnification.mp3",
+      "hash": "e504b639",
+      "chars": 272
+    },
+    "tx/default": {
+      "file": "tx/default.mp3",
+      "hash": "f35d125e",
+      "chars": 265
+    },
+    "tx/eviction": {
+      "file": "tx/eviction.mp3",
+      "hash": "3ee201c8",
+      "chars": 313
+    },
+    "tx/acceleration": {
+      "file": "tx/acceleration.mp3",
+      "hash": "d4c7d1b6",
+      "chars": 259
+    },
+    "tx/holdover-remedies": {
+      "file": "tx/holdover-remedies.mp3",
+      "hash": "79d9e87b",
+      "chars": 535
+    },
+    "tx/authority-moveout-notice": {
+      "file": "tx/authority-moveout-notice.mp3",
+      "hash": "2c44e7ab",
+      "chars": 487
+    },
+    "tx/moveout-cleaning": {
+      "file": "tx/moveout-cleaning.mp3",
+      "hash": "f29d2517",
+      "chars": 362
+    },
+    "tx/moveout-inspection": {
+      "file": "tx/moveout-inspection.mp3",
+      "hash": "40dd44f5",
+      "chars": 366
+    },
+    "tx/surrender-abandonment": {
+      "file": "tx/surrender-abandonment.mp3",
+      "hash": "03eeaa16",
+      "chars": 434
+    },
+    "tx/removal-storage": {
+      "file": "tx/removal-storage.mp3",
+      "hash": "f2ce64d8",
+      "chars": 376
+    },
+    "tx/taa-membership": {
+      "file": "tx/taa-membership.mp3",
+      "hash": "bef25e1c",
+      "chars": 308
+    },
+    "tx/general-clauses": {
+      "file": "tx/general-clauses.mp3",
+      "hash": "e08182e5",
+      "chars": 386
+    },
+    "tx/waivers": {
+      "file": "tx/waivers.mp3",
+      "hash": "d4c5e3b4",
+      "chars": 478
+    },
+    "tx/special-provisions": {
+      "file": "tx/special-provisions.mp3",
+      "hash": "4bd3b870",
+      "chars": 485
+    }
+  }
 }
