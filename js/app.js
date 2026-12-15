@@ -268,7 +268,7 @@ function preloadNext() {
 const SPEECH_OK = 'speechSynthesis' in window
   && typeof window.SpeechSynthesisUtterance === 'function';
 const CHUNK_MAX = 300;          // browser engines truncate very long utterances
-const speech = { btn: null, token: 0, audio: null };
+const speech = { btn: null, token: 0, audio: null, hid: null };
 let manifestPromise = null;
 
 function loadManifest() {
@@ -332,6 +332,7 @@ function stopSpeech({ notify = false } = {}) {
   const was = speech.btn;
   speech.token += 1;
   speech.btn = null;
+  speech.hid = null;
   if (speech.audio) {
     speech.audio.onended = speech.audio.onerror = null;
     speech.audio.pause();
@@ -387,6 +388,7 @@ async function startListening(h, btn) {
   if (!script) return;
   const token = ++speech.token;
   speech.btn = btn;
+  speech.hid = h.id;                    // what is being narrated right now
   setSpeakBtn(btn, true);
   speakMsg(btn, '');
   announce(`Playing ${h.title}.`);
@@ -427,6 +429,12 @@ function attachListen(host, h) {
   img.setAttribute('aria-hidden', 'true');
   btn.appendChild(img);
   setSpeakBtn(btn, false);
+  // this term is still playing through a re-render: adopt the new button so it
+  // reads as playing and still works as Stop
+  if (speech.hid === h.id) {
+    speech.btn = btn;
+    setSpeakBtn(btn, true);
+  }
   // click covers mouse, touch, Enter and Space on a real <button>
   btn.addEventListener('click', () => {
     if (speech.btn === btn) stopSpeech({ notify: true });
@@ -440,8 +448,12 @@ function attachListen(host, h) {
    explanation panel
    ========================================================================= */
 function renderPanel() {
-  stopSpeech();                         // the term being played is about to go
   const id = activeId();
+  // A hover preview re-renders this panel on every mouse move, so stopping
+  // unconditionally would cut a recording off mid-sentence. Stop only when the
+  // term being narrated is no longer the term on display. Page and lease
+  // changes call stopSpeech() themselves before they get here.
+  if (speech.hid && speech.hid !== id) stopSpeech();
   const p = els.panelBody;
   els.panel.classList.toggle('panel--idle', !id);
   p.textContent = '';
