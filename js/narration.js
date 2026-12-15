@@ -26,8 +26,8 @@ export const MANIFEST_URL = AUDIO_DIR + 'manifest.json';
 export function narrationSections(h) {
   if (!h) return [];
   return [
-    ['What this means', h.meaning],
-    ['Example', h.example],
+    ['So what does this mean?', h.meaning],
+    ['In this example:', h.example],
   ]
     .filter(([, t]) => t && t.trim())
     .map(([label, text]) => ({ label, text: speakable(text) }));
@@ -38,7 +38,7 @@ export const hasNarration = (h) => narrationSections(h).length > 0;
 /** the exact string sent to ElevenLabs (and to the browser fallback voice) */
 export function narrationScript(h) {
   return narrationSections(h)
-    .map(({ label, text }) => `${label}. ${/[.!?:;]$/.test(text) ? text : text + '.'}`)
+    .map(({ label, text }) => `${label} ${/[.!?:;]$/.test(text) ? text : text + '.'}`)
     .join('\n\n');
 }
 
