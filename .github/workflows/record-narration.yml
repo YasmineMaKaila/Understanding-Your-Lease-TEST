@@ -1,22 +1,34 @@
 # Records the Listen narration in ElevenLabs' Jessica voice and saves it to the guide.
-# Lives at .github/workflows/record-narration.yml in the repository.
+#
+# Needs the repository secret ELEVENLABS_API_KEY (Settings > Secrets and variables > Actions).
+# Run it from the Actions tab: "Record Jessica narration" > Run workflow.
 name: Record Jessica narration
 
 on:
   workflow_dispatch:
     inputs:
       folder:
-        description: "Folder that contains the guide's index.html"
+        description: "Folder holding index.html. Use . if the guide is at the repository root."
         required: true
-        default: "lease-explainer-github-ready_7"
+        default: "."
+      lease:
+        description: "Which lease to record"
+        required: true
+        type: choice
+        options: ["tx", "ga", "both"]
+        default: "tx"
       only:
-        description: "Test one term only (e.g. rent). Leave blank to record every term."
+        description: "Test one term only (e.g. rent-prorated). Leave blank to record the whole lease."
         required: false
         default: ""
+      dry_run:
+        description: "List what would be recorded and stop. Makes no API calls and costs nothing."
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
-  pages: write
 
 concurrency:
   group: record-narration
@@ -37,41 +49,34 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ONLY: ${{ inputs.only }}
+          LEASE: ${{ inputs.lease }}
+          DRY: ${{ inputs.dry_run }}
         run: |
-          if [ -z "$ELEVENLABS_API_KEY" ]; then
+          set -eu
+          ARGS=""
+          [ "$LEASE" != "both" ] && ARGS="$ARGS --lease=$LEASE"
+          [ -n "$ONLY" ] && ARGS="$ARGS --only=$ONLY"
+
+          if [ "$DRY" = "true" ]; then
+            node tools/generate-narration.mjs --dry-run $ARGS
+            exit 0
+          fi
+
+          if [ -z "${ELEVENLABS_API_KEY:-}" ]; then
             echo "::error::The ELEVENLABS_API_KEY secret is missing. Add it under Settings > Secrets and variables > Actions."
             exit 1
           fi
-          if [ -n "$ONLY" ]; then
-            node tools/generate-narration.mjs --only="$ONLY"
-          else
-            node tools/generate-narration.mjs
-          fi
+          node tools/generate-narration.mjs $ARGS
 
-      # Runs even if recording stopped partway (for example, out of credits),
-      # so every clip that was already paid for is kept.
       - name: Save recordings to the repository
-        id: save
-        if: always()
+        if: ${{ !inputs.dry_run }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "${{ inputs.folder }}/assets/audio"
           if git diff --cached --quiet; then
             echo "Nothing new to save."
-            echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-            git commit -m "Record Jessica narration${{ inputs.only && format(' ({0})', inputs.only) || '' }}"
+            git commit -m "Record Jessica narration (${{ inputs.lease }}${{ inputs.only && format(', {0}', inputs.only) || '' }})"
             git push
-            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
-
-      # A save made by this workflow does not start a GitHub Pages rebuild on
-      # its own, so ask Pages to republish the site with the new recordings.
-      - name: Republish the site
-        if: always() && steps.save.outputs.changed == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh api -X POST "repos/${{ github.repository }}/pages/builds" \
-            || echo "::warning::Could not start a Pages rebuild. Edit and commit any file to republish the site."
