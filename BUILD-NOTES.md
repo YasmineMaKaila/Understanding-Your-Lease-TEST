@@ -250,3 +250,61 @@ a `dry_run` checkbox that lists what would be recorded without calling the API. 
 where it was: the repository secret `ELEVENLABS_API_KEY`, never in any file.
 
 The README's narration section still described the old four-section script and was corrected.
+
+**Spoken lead-ins, 15 December.** The narration introduced each section with a flat
+`"What this means."` / `"Example."`. It now says **"So what does this mean?"** and
+**"In this example:"**. The question mark is deliberate — it gives the voice a rising
+intonation and keeps it conversational. `narrationScript()` no longer appends a full stop
+after the lead, since the leads carry their own punctuation.
+
+`"An example is"` was considered and rejected: every `example` field is already a complete
+sentence, so it would have read *"An example is Monthly base rent is $1,540.00."*
+
+These leads are spoken only. The panel's own headings are set in `js/app.js` and did not change.
+
+Totals moved slightly: Texas 18,821 → **19,365** characters, Georgia 8,623 → **9,061**.
+Every clip's fingerprint changed with the wording, so the one test clip already recorded
+(`tx/rent-prorated`) is now stale and re-records on the next run — 354 characters.
+
+**The three Georgia strings, fixed.** All were in text that the new narration speaks aloud.
+
+* `rent` — *"which **6** caps at ten percent"* → *"which **Paragraph 6** caps at ten percent"*
+* `early-moveout` — *"which **11** caps at 100%"* → *"which **Paragraph 11** caps at 100%"*
+* `security-deposit` — *"Peachtree State Bank **&** Trust"*
+
+The first two restore a word a find-and-replace had dropped; neither changes legal meaning.
+
+The ampersand was handled differently — in `speakable()` rather than in the data:
+
+```js
+.replace(/\s&\s/g, ' and ')                        // "Bank & Trust" reads as "and"
+```
+
+"&" is the correct way to write a bank's name, so the screen still shows *Peachtree State
+Bank & Trust* in both the example and the facts table; only the spoken version says "and".
+The rule covers any ampersand in either lease, now or later, rather than one string.
+
+Totals after the fix: Georgia 9,061 → **9,083** characters (two × "Paragraph " plus "and" for
+"&"), Texas unchanged at **19,365**, both **28,448**. Georgia and Texas both now lint clean —
+no bare paragraph numbers, section symbols, Latin abbreviations, runs of capitals or stray
+ampersands in any of the 106 scripts.
+
+**Panel header, 15 December.** Three changes, none of which touch `js/narration.js`, so every
+recorded clip keeps its fingerprint and nothing needs re-recording.
+
+* The paragraph pill is now outlined in **#0092BD** — the exact colour that outlines the
+  selected provision on the lease — rather than filled. Filling it and keeping white text
+  measures 3.59:1, below AA for text that small; outlined, with navy text on white, it is
+  12.98:1. Outlining also rhymes with the document, where the provision is outlined in that
+  colour rather than filled.
+* The ring around the Listen button while playing is gone.
+* The "Stop reading" caption is gone — the span is no longer created at all.
+
+With no ring and no caption, the playing state is carried by `aria-pressed`, the accessible
+name ("Stop listening: Parties"), the tooltip, a slight dimming of the icon, and the audio
+itself. Nothing was relying on colour alone before or after.
+
+The masthead lease switch was moved onto the same **#0092BD** the same way: the selected
+segment carries a 1.5px ring and a 14% tint of it with navy text, measuring **11:1**, rather
+than a solid fill with white text at 3.59:1. The check mark stays, so selection is never
+carried by colour alone.

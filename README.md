@@ -128,7 +128,8 @@ the data so the two don't drift.
 ## Listen narration (ElevenLabs, voice: Jessica)
 
 Each term's **Listen** button plays a recording of **What This Means**, then **Example** where the
-term has one. The lease excerpt, Key Term, Why It Matters, Important to Know, the facts table, SOE
+term has one, each introduced by a spoken lead-in — *"So what does this mean?"* and
+*"In this example:"*. Those leads are spoken only; the headings on the page are unchanged. The lease excerpt, Key Term, Why It Matters, Important to Know, the facts table, SOE
 links and review flags are not read — they are on the page to read.
 
 Recordings are made ahead of time, so no ElevenLabs key is ever in the browser:
@@ -138,8 +139,8 @@ node tools/generate-narration.mjs --dry-run --lease=tx                     # wha
 ELEVENLABS_API_KEY=sk_... node tools/generate-narration.mjs --lease=tx     # record into assets/audio/tx/
 ```
 
-Leave `--lease` off to do both. Current totals: Texas 56 clips / 18,821 characters, Georgia 50 /
-8,623, both 106 / 27,444.
+Leave `--lease` off to do both. Current totals: Texas 56 clips / 19,365 characters, Georgia 50 /
+9,083, both 106 / 28,448.
 
 **To record from GitHub instead of your own computer**, add the key as the repository secret
 `ELEVENLABS_API_KEY` (Settings → Secrets and variables → Actions), then run **Record Jessica

@@ -314,8 +314,8 @@ function setSpeakBtn(btn, playing) {
   const label = btn.dataset.speakLabel || 'this term';
   btn.classList.toggle('is-speaking', playing);
   btn.setAttribute('aria-pressed', playing ? 'true' : 'false');
-  // the control is an image, so its state is carried by an accessible name,
-  // a tooltip and a visible text label — never by colour alone
+  // the control is an image with no caption, so its state is carried by the
+  // accessible name, the tooltip and aria-pressed — and by the audio itself
   btn.setAttribute('aria-label', playing ? `Stop listening: ${label}` : `Listen: ${label}`);
   btn.title = playing ? 'Stop listening' : 'Listen';
 }
@@ -423,7 +423,6 @@ function attachListen(host, h) {
   btn.type = 'button';
   btn.dataset.speakLabel = h.title;
   btn.setAttribute('aria-pressed', 'false');
-  btn.appendChild(el('span', 'speak__txt', 'Stop reading'));
   const img = el('span', 'speak__img');
   img.setAttribute('aria-hidden', 'true');
   btn.appendChild(img);
